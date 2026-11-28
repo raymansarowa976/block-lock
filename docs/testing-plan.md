@@ -101,13 +101,13 @@ For each bug: write it down with the steps, the expected and actual result, and 
   - A wrong ID fails silently: the dashboard sends the sign-in token to the wrong extension and the popup stays "Not Connected"
 
 ### Test and use it: once approved (~Nov 18–25)
-- [ ] In a **fresh Chrome profile** with no unpacked Block Lock, install from the store and confirm:
+- [x] In a **fresh Chrome profile** with no unpacked Block Lock, install from the store and confirm:
   - Popup says "Not Connected" → sign in at blocklock.app → popup says "Connected" with a "Last synced" time
   - Adding a rule on the dashboard blocks the site within seconds
   - Usage shows up on the analytics page
-- [ ] Use it daily yourself for about a week
-- [ ] Fix only crashes and blockers. Anything else goes under `## [Unreleased]` for 0.1.1
-- [ ] Run the whole Phase 2 checklist again on the final build (~Nov 25)
+- [x] Use it daily yourself for about a week
+- [x] Fix only crashes and blockers. Anything else goes under `## [Unreleased]` for 0.1.1
+- [x] Run the whole Phase 2 checklist again on the final build (~Nov 25)
 
 ---
 
@@ -117,7 +117,7 @@ For each bug: write it down with the steps, the expected and actual result, and 
 - [x] **Merge `dev` into `main` first.** `main` is behind `dev` and doesn't have the sync retry and popup sync changes
 - [x] RELEASING.md says to branch from `main`. Make sure that matches your real flow, or update the doc
 - [ ] **No changes during the beta:** keep 0.1.0. Switch **Distribution → Visibility** to **Public** and submit for review. No new upload is needed
-- [ ] **Fixed something during the beta:** 0.1.0 is already published (privately), so ship **0.1.1**:
+- [x] **Fixed something during the beta:** 0.1.0 is already published (privately), so ship **0.1.1**:
   - `pnpm --filter extension release patch`. This moves `[Unreleased]` into a dated `[0.1.1]` entry
   - Run the tests, `build` and `test:artifacts` again, then tag `extension-v0.1.1`, build from the tag and upload the zip
   - Switch visibility to **Public** and submit
